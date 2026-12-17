@@ -1,0 +1,10 @@
+we should first setp up the frontend and backend and connect them with each other 
+we should try to map out the full process of how we will be connecting to the sahrepoint and how we will be using it 
+we can try to connect the front and back to sharepoint if it is possible 
+in the sharepoint we should first think the initila starting folders and files and then make it in the sharepoint
+we should then see that if the front adn the nack habe an acces to the sharepoint folders
+we can finalize a incharge of each feild which will be the anchor pout regarding one deparment
+we should make the roles neeeded
+everbody should first make the branches and then should tell if they are finding any issues 
+we should make the homepage and try to see if the three of sectons are working correctly and efficiently 
+we should try finialzing and testing the agent model we will be using 
